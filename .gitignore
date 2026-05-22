@@ -1,0 +1,13 @@
+# Worker internals
+pid
+role
+worker.log
+SPEC.txt
+TASK.txt
+PROPOSAL.md
+COVER_LETTER.txt
+node_modules/
+build/
+dist/
+.env
+.env.local

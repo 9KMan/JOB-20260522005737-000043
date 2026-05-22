@@ -1,0 +1,10 @@
+{
+  "name": "Sama Audio",
+  "version": "1.0.0",
+  "display_name": "Sama Audio",
+  "ios": {
+    "bundle_id": "com.samaaudio.app",
+    "app_id": "",
+    "team_id": ""
+  }
+}
